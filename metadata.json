@@ -1,0 +1,8 @@
+{
+  "name": "Eye Tracker",
+  "description": "An interactive eye and head tracking application using the device camera.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
